@@ -1,0 +1,54 @@
+body {
+    background-color: rgb(132, 6, 6);
+}
+
+.nav {
+    background-color: rgb(198, 31, 64);
+    height: 70px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+}
+.nav a {
+    color: rgb(255, 255, 255);
+    text-decoration: double;
+     background-color: rgb(114, 2, 24);
+    padding: 10px 20px;
+    border-radius: 8px;
+    position: relative;
+    top: 0px;
+    transition: 500ms;
+}
+
+.nav a:hover {
+    background-color: rgb(215, 27, 27);
+    top: 0px;
+   
+}
+
+h1 {
+    color: aliceblue;
+    text-align: center;
+    display: flex;
+}
+.gallery {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.gallery img {
+    margin: 15px;
+    display: flex;
+    border-radius: 15px;
+    width: 200px;
+
+}
+
+.gallery img:hover {
+    transform: scale(120%) rotate(5deg) translate(-20px);
+    transition: 250ms;
+}
